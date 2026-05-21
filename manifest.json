@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "name": "Privacy Monitor",
+  "version": "1.0.0",
+  "description": "Detecta vetores de rastreamento e riscos de privacidade durante a navegacao.",
+  "permissions": [
+    "tabs",
+    "webRequest",
+    "webNavigation",
+    "cookies",
+    "storage",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "browser_action": {
+    "default_title": "Privacy Monitor",
+    "default_popup": "popup/popup.html"
+  },
+  "web_accessible_resources": ["injected.js"],
+  "data_collection_permissions": {
+    "collects": false,
+    "reasons": []
+  }
+}

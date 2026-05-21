@@ -1,0 +1,74 @@
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  margin: 0;
+  padding: 16px;
+  width: 360px;
+  background: #f6f4f0;
+  color: #1a1a1a;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid #d9d2c9;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 12px 0 6px;
+}
+
+#score {
+  font-weight: bold;
+  background: #1a1a1a;
+  color: #f6f4f0;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+section {
+  margin-bottom: 12px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #fff;
+  border: 1px solid #e2dbd2;
+  border-radius: 6px;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.badge {
+  background: #f0a500;
+  color: #1a1a1a;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.note {
+  font-size: 11px;
+  color: #5a5248;
+}
